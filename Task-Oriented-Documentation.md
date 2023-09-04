@@ -8,6 +8,7 @@ In order to use the calculator software follow these steps:
 1. Wait for the calculator app to appear on the screen.
 ## Calculator's Interface
 Here is a walkthrough of the interface to help get you familiarized with it:
+![](https://github.com/isRenad/Technical-Writing-Subject/blob/main/Screenshot%202023-09-04%20at%209.25.15%20PM.png)
 1. #### Display:
    The display area is where numbers, calculations, and results are shown.
 1. #### Numeric Buttons:
