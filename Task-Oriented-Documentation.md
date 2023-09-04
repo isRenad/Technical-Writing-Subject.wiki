@@ -30,5 +30,3 @@ Here is a walkthrough of the interface to help get you familiarized with it:
 1. Clear and Equals Buttons:
    * Clear (C): Press this button to clear the current input or calculation.
    * Equals (=): Press this button to perform the final calculation and display the result.
-
-![](Screenshot 2023-09-04 at 9.25.15 PM.png)
