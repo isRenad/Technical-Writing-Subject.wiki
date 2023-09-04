@@ -15,10 +15,13 @@ Here is a walkthrough of the interface to help get you familiarized with it:
 1. #### Arithmetic Operation Buttons:
    To perform basic arithmetic operations, locate the operation buttons:
 
-   * Addition (+): Use this button to add numbers.
-   * Subtraction (-): Use this button to subtract numbers.
-   * Multiplication (×): Use this button to multiply numbers.
-   * Division (÷): Use this button to divide numbers.
+   | Operation | Symbol | Description |
+   | --- | --- | --- | 
+   | Addition | + | add numbers |
+   | Subtraction | - | subtract numbers |
+   | Multiplication | * | multiply numbers |
+   | Division | ÷ | divide numbers |
+  
 1. #### Scientific Function Buttons:
    The calculator interface has additional buttons for scientific calculations:
 
